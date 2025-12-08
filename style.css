@@ -313,7 +313,7 @@ color: white;
 .box input::placeholder {
     color: white;
 }
-@media (min-width: 769px) and (max-width: 1024px) {
+@media (max-width: 1200px) and (max-height: 1500px) {
    .navbar {
         height: 25vh;
         gap: 10px;
@@ -328,6 +328,10 @@ color: white;
     }
     .headings {
         height: 25vh;
+    }
+      .second-container {
+        height: auto; 
+        flex-direction: column;
     }
     .second-container-part1 {
         flex-direction: column; 
@@ -386,7 +390,7 @@ color: white;
 }
 
 
-@media (max-width: 768px) {
+@media (max-width: 768px) and and (max-height: 1500px) {
     .navbar {
         height: 10vh;
         gap: 10px;
@@ -490,5 +494,6 @@ color: white;
         width: 100%;
         max-width: 300px;
     }
+
 
 }
