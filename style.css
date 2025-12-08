@@ -339,12 +339,12 @@ color: white;
         padding: 20px;
     }
     .image {
-        width: 100%; 
+        width: 70%; 
         height: 35vh;
         padding: 10px;
     }
     .image img{
-        width: 100%; 
+        width: 70%; 
         height: 35vh;
         padding: 10px;
     }
@@ -365,10 +365,10 @@ color: white;
     .icons {
         width: 100%;
     }
-    .gallery {
+    /* .gallery {
         grid-template-columns: repeat(3, 1fr); 
         padding: 20px;
-    }
+    } */
     .images {
         height: 30vh; 
     }
@@ -497,4 +497,5 @@ color: white;
 
 
 }
+
 
